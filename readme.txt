@@ -46,6 +46,10 @@ Birth charts, synastry, transits, moon phases, and more — powered by the Astro
 
 == Frequently Asked Questions ==
 
+= Do I need a Swiss Ephemeris license? =
+
+No. The hosted Astrologer API uses LibEphemeris. You can use it on commercial WordPress sites without a separate Swiss Ephemeris license. See https://kerykeion.net/astrologer-api/licensing.
+
 = Do I need a RapidAPI subscription? =
 
 Yes. The plugin acts as a WordPress-native client for the Astrologer service on RapidAPI. A free tier is available for evaluation; production sites typically move to a paid plan for higher rate limits.

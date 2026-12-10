@@ -220,3 +220,5 @@ make clean     # Remove build artifacts
 ## License
 
 GPL-2.0-or-later. See [LICENSE](LICENSE).
+
+The plugin calls the hosted Astrologer API, so commercial WordPress sites do not need a Swiss Ephemeris license. [API licensing](https://kerykeion.net/astrologer-api/licensing).
