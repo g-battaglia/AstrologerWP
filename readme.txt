@@ -54,6 +54,10 @@ Astrologer API Playground integrates the [Astrologer API](https://rapidapi.com/g
 
 == Frequently Asked Questions ==
 
+= Do I need a Swiss Ephemeris license? =
+
+No. The hosted Astrologer API uses LibEphemeris. You can use it on commercial WordPress sites without a separate Swiss Ephemeris license. See https://kerykeion.net/astrologer-api/licensing.
+
 = Where do I get an API key? =
 
 Sign up at [RapidAPI](https://rapidapi.com/gbattaglia/api/astrologer) and subscribe to the Astrologer API. Copy the API key from your RapidAPI dashboard.
